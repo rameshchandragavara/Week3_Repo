@@ -1,0 +1,4 @@
+# Week 3: Python libraries for all labs.
+# Install with: pip install -r requirements.txt
+pandas
+requests
